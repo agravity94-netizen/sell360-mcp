@@ -1,0 +1,212 @@
+{
+  "generated_at": "2026-03-25T06:49:16.524Z",
+  "total_files": 27,
+  "folders": [
+    "distributor-apis",
+    "distributor-inventory-adjustments",
+    "distributor-management",
+    "employee-management",
+    "geographic-structure",
+    "node-api-employee",
+    "ob-monthly-sales-targets",
+    "posm-management",
+    "primary-sales-order-management",
+    "product-management",
+    "retailer-management",
+    "route-pjp-management",
+    "trade-discounts",
+    "trade-offer",
+    "_project"
+  ],
+  "files": [
+    {
+      "path": "distributor-apis/business.md",
+      "folder": "distributor-apis",
+      "title": "Distributor Portal: Business Overview",
+      "description": "<div style=\"background-color: #eff6ff; border-left: 4px solid #1e40af; padding: 12px 16px; margin: 16px 0; border-radius",
+      "size": 28786
+    },
+    {
+      "path": "distributor-apis/overview.md",
+      "folder": "distributor-apis",
+      "title": "Distributor Portal",
+      "description": "<div style=\"background-color: #eff6ff; border-left: 4px solid #1e40af; padding: 12px 16px; margin: 16px 0; border-radius",
+      "size": 9205
+    },
+    {
+      "path": "distributor-apis/qa.md",
+      "folder": "distributor-apis",
+      "title": "Distributor Portal: QA Guide",
+      "description": "<div style=\"background-color: #fffbeb; border-left: 4px solid #b45309; padding: 12px 16px; margin: 16px 0; border-radius",
+      "size": 52090
+    },
+    {
+      "path": "distributor-apis/support.md",
+      "folder": "distributor-apis",
+      "title": "Distributor Portal: Support Guide",
+      "description": "<div style=\"background-color: #eff6ff; border-left: 4px solid #1e40af; padding: 12px 16px; margin: 16px 0; border-radius",
+      "size": 29589
+    },
+    {
+      "path": "distributor-apis/technical.md",
+      "folder": "distributor-apis",
+      "title": "Distributor Portal: Technical Reference",
+      "description": "<div style=\"background-color: #ecfdf5; border-left: 4px solid #047857; padding: 12px 16px; margin: 16px 0; border-radius",
+      "size": 90838
+    },
+    {
+      "path": "distributor-inventory-adjustments/overview.md",
+      "folder": "distributor-inventory-adjustments",
+      "title": "Distributor Inventory Adjustments",
+      "description": "Manages stock adjustments and reconciliation for distributor inventory.",
+      "size": 378
+    },
+    {
+      "path": "distributor-management/overview.md",
+      "folder": "distributor-management",
+      "title": "Distributor Management",
+      "description": "Manages distributor setup, types (Sole, Sole Handler, Sub Distributor), and hierarchy.",
+      "size": 371
+    },
+    {
+      "path": "employee-management/overview.md",
+      "folder": "employee-management",
+      "title": "Employee Management",
+      "description": "Manages employee master data, roles, assignments, and organizational hierarchy.",
+      "size": 358
+    },
+    {
+      "path": "geographic-structure/overview.md",
+      "folder": "geographic-structure",
+      "title": "Geographic Structure",
+      "description": "Manages the hierarchy of Regions, Areas, Territories used across SELL360.",
+      "size": 354
+    },
+    {
+      "path": "node-api-employee/overview.md",
+      "folder": "node-api-employee",
+      "title": "Start Here: Employee and Workforce Management",
+      "description": "<div style=\"background-color: #eff6ff; border-left: 4px solid #1e40af; padding: 12px 16px; margin: 16px 0; border-radius",
+      "size": 11098
+    },
+    {
+      "path": "ob-monthly-sales-targets/overview.md",
+      "folder": "ob-monthly-sales-targets",
+      "title": "OB Monthly Sales Targets",
+      "description": "Tracks monthly sales targets for Order Bookers including DRR and RRR metrics.",
+      "size": 366
+    },
+    {
+      "path": "posm-management/business.md",
+      "folder": "posm-management",
+      "title": "Business Overview: POSM (Point of Sale Material)",
+      "description": "<div style=\"background-color: #eff6ff; border-left: 4px solid #1e40af; padding: 12px 16px; margin: 16px 0; border-radius",
+      "size": 23530
+    },
+    {
+      "path": "posm-management/overview.md",
+      "folder": "posm-management",
+      "title": "Start Here: POSM (Point of Sale Material)",
+      "description": "<div style=\"background-color: #eff6ff; border-left: 4px solid #1e40af; padding: 12px 16px; margin: 16px 0; border-radius",
+      "size": 10403
+    },
+    {
+      "path": "posm-management/qa.md",
+      "folder": "posm-management",
+      "title": "QA Guide: POSM (Point of Sale Material)",
+      "description": "<div style=\"background-color: #fffbeb; border-left: 4px solid #b45309; padding: 12px 16px; margin: 16px 0; border-radius",
+      "size": 48049
+    },
+    {
+      "path": "posm-management/support.md",
+      "folder": "posm-management",
+      "title": "Support Guide: POSM (Point of Sale Material)",
+      "description": "<div style=\"background-color: #eff6ff; border-left: 4px solid #1e40af; padding: 12px 16px; margin: 16px 0; border-radius",
+      "size": 27770
+    },
+    {
+      "path": "posm-management/technical.md",
+      "folder": "posm-management",
+      "title": "Technical Reference: POSM (Point of Sale Material)",
+      "description": "<div style=\"background-color: #ecfdf5; border-left: 4px solid #047857; padding: 12px 16px; margin: 16px 0; border-radius",
+      "size": 77687
+    },
+    {
+      "path": "primary-sales-order-management/business.md",
+      "folder": "primary-sales-order-management",
+      "title": "Business Overview: Primary Sales Order Cycle",
+      "description": "<div style=\"background-color: #eff6ff; border-left: 4px solid #1e40af; padding: 12px 16px; margin: 16px 0; border-radius",
+      "size": 26610
+    },
+    {
+      "path": "primary-sales-order-management/overview.md",
+      "folder": "primary-sales-order-management",
+      "title": "Start Here: Primary Sales Order Cycle",
+      "description": "<div style=\"background-color: #eff6ff; border-left: 4px solid #1e40af; padding: 12px 16px; margin: 16px 0; border-radius",
+      "size": 11483
+    },
+    {
+      "path": "primary-sales-order-management/qa.md",
+      "folder": "primary-sales-order-management",
+      "title": "QA Guide: Primary Sales Order Cycle",
+      "description": "<div style=\"background-color: #fffbeb; border-left: 4px solid #b45309; padding: 12px 16px; margin: 16px 0; border-radius",
+      "size": 39712
+    },
+    {
+      "path": "primary-sales-order-management/support.md",
+      "folder": "primary-sales-order-management",
+      "title": "Support Guide: Primary Sales Order Cycle",
+      "description": "<div style=\"background-color: #eff6ff; border-left: 4px solid #1e40af; padding: 12px 16px; margin: 16px 0; border-radius",
+      "size": 31260
+    },
+    {
+      "path": "primary-sales-order-management/technical.md",
+      "folder": "primary-sales-order-management",
+      "title": "Technical Reference: Primary Sales Order Cycle",
+      "description": "<div style=\"background-color: #ecfdf5; border-left: 4px solid #047857; padding: 12px 16px; margin: 16px 0; border-radius",
+      "size": 59950
+    },
+    {
+      "path": "product-management/overview.md",
+      "folder": "product-management",
+      "title": "Product Management",
+      "description": "Manages products, SKUs, units, pricing, and product catalogues.",
+      "size": 340
+    },
+    {
+      "path": "retailer-management/overview.md",
+      "folder": "retailer-management",
+      "title": "Retailer Management",
+      "description": "Handles retailer registration, classification, channels, segments, and route assignments.",
+      "size": 368
+    },
+    {
+      "path": "route-pjp-management/overview.md",
+      "folder": "route-pjp-management",
+      "title": "Route and PJP Management",
+      "description": "Manages daily visit routes and Planned Journey Plans for field staff.",
+      "size": 358
+    },
+    {
+      "path": "trade-discounts/overview.md",
+      "folder": "trade-discounts",
+      "title": "Trade Discounts",
+      "description": "Manages slab discounts and volume-based pricing rules.",
+      "size": 325
+    },
+    {
+      "path": "trade-offer/overview.md",
+      "folder": "trade-offer",
+      "title": "Trade Offer",
+      "description": "Manages promotional trade schemes such as Buy X Get Y Free offers.",
+      "size": 329
+    },
+    {
+      "path": "_project/overview.md",
+      "folder": "_project",
+      "title": "SELL360 - Sales Force Automation Solution",
+      "description": "A unified platform connecting company policies, distributor operations, and field sales execution into one data-driven p",
+      "size": 2842
+    }
+  ]
+}
